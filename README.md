@@ -8,3 +8,9 @@ red física como un equipo más, con su propia IP, y eso expondría a mis
 otros dispositivos si la VM se viera comprometida o ejecutara algo
 malicioso. Usé NAT solo durante la instalación, para descargar lo
 necesario para las Guest Additions.
+
+## Configuración de red
+![Configuración de red](red.png)
+
+## Instantáneas
+![Snapshot inicial](Instantaneas.png)
